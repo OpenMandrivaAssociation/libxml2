@@ -35,10 +35,10 @@
 Summary:	Library providing XML and HTML support
 Name:		libxml2
 Version:	2.15.4
-Release:	5
+Release:	6
 License:	MIT
 Group:		System/Libraries
-Url:		https://www.xmlsoft.org/
+Url:		https://gitlab.gnome.org/GNOME/libxml2/-/wikis/home
 Source0:	https://download.gnome.org/sources/libxml2/%(echo %{version}|cut -d. -f1-2)/libxml2-%{version}.tar.xz
 #Source0:	http://xmlsoft.org/sources/%{name}-%{version}.tar.gz
 Patch1:		libxml2-2.9.9-no-Lusrlib.patch
